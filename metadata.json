@@ -1,0 +1,5 @@
+{
+  "name": "CrediFácil Gestor",
+  "description": "Sistema completo de gestão de crédito pessoal com análise de risco via IA, controle de fluxo de caixa, calculadora financeira e integração com WhatsApp para cobranças.",
+  "requestFramePermissions": []
+}
